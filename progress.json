@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:35:35.544Z",
+  "generated_at": "2026-12-24T15:23:17.665Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -167,6 +167,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-24T11:35:34.199Z",
       "last_pushed_at": "2026-12-24T11:35:34.199Z"
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-12-24T15:23:14.149Z",
+      "last_pushed_at": "2026-12-24T15:23:14.149Z"
     }
   }
 }
