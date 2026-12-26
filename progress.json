@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:56:57.361Z",
+  "generated_at": "2026-12-26T06:51:22.389Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -189,6 +189,19 @@
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-12-26T05:56:56.819Z",
       "last_pushed_at": "2026-12-26T05:56:56.819Z"
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-26T06:51:22.165Z",
+      "last_pushed_at": "2026-12-26T06:51:22.165Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
